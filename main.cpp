@@ -4,6 +4,7 @@
 #include <limits>
 #include <algorithm>
 #include <cstring> // memcpy
+#include <ctime>
 
 struct Node {
     char board[3][3];
@@ -174,7 +175,8 @@ Node* makeRoot(const char board[3][3], char playerToMove) {
 
 // ---------- MAIN INTERATIVO ----------
 int main() {
-    std::srand(std::time(nullptr));  // inicializa aleatoriedade
+    std::srand(time(nullptr));
+  // inicializa aleatoriedade
 
     char board[3][3] = {
         { ' ', ' ', ' ' },
